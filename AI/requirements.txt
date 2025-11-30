@@ -1,0 +1,6 @@
+requests
+PyPDF2
+mammoth
+SpeechRecognition
+pyttsx3
+pyaudio
